@@ -332,3 +332,4 @@ ASALocalRun/
 # User defined block
 out/
 gtest/
+/.worktrees/
