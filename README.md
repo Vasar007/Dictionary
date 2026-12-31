@@ -1,6 +1,10 @@
 # Dictionary
 
+[![C++ build](https://github.com/Vasar007/Dictionary/actions/workflows/cpp.yml/badge.svg?branch=master)](https://github.com/Vasar007/Dictionary/actions/workflows/cpp.yml)
+
 Repository with simple dictionary implementation and tests.
+
+Build with CMake 3.16 or later and a 64-bit C++17 compiler. To update an existing checkout, run `git submodule sync` and then `git submodule update --init`.
 
 Concurrent dictionary sources:
 

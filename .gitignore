@@ -333,3 +333,5 @@ ASALocalRun/
 out/
 gtest/
 /.worktrees/
+
+/build/

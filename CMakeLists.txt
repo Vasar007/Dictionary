@@ -1,4 +1,4 @@
-﻿cmake_minimum_required (VERSION 3.8)
+﻿cmake_minimum_required (VERSION 3.16)
 
 # Enable debug symbols by default, must be done before project() statement.
 if (NOT CMAKE_BUILD_TYPE)
